@@ -2,7 +2,7 @@ This repository contains datasets, scripts, and results for the analyses publish
 
 
 
-The manuscript is available here (to be updated):
+The manuscript is available here: https://academic.oup.com/aob/advance-article/doi/10.1093/aob/mcaf046/8086911?login=false
 
 ## 📂 Data
 - **Folder:** [`Data`](https://github.com/JaJeBacz/Heliophila/tree/main/Data)
